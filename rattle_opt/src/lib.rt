@@ -1,0 +1,17 @@
+#![targets("x86_64-linux")]
+#![total]
+
+// Before the common shift, each output selects between the original
+// value and the update using the same unsigned comparison.
+#[unsafe(no_mangle)]
+pub extern "C" fn select_digit(old: u32, candidate: u32, r: u32, t: u32) -> u32
+    ensures { result ≡ cond (ltb r t) old candidate }
+{
+    if r >= t { candidate } else { old }
+}
+
+#[test]
+fn edge() {
+    assert!(select_digit(4, 8, 3, 4) == 4);
+    assert!(select_digit(4, 8, 4, 4) == 8);
+}
