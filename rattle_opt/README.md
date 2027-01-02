@@ -6,7 +6,7 @@ The separate C drivers in `followup/` time the public functions, check results a
 
 ## Check the proof
 
-Use x86-64 Linux with AVX2. Place a [Rattlecage checkout](https://github.com/offlineartisan/rattlecage/tree/d285cdd4c5231128eba8f32f5b53975c2ab8dfca) named `rattlecage` beside this repository. Follow its [toolchain instructions](https://github.com/offlineartisan/rattlecage/blob/d285cdd4c5231128eba8f32f5b53975c2ab8dfca/README.md#building-the-toolchain) first. From this repository's root on the proof branch, run the following commands with Bazel 9.3.1.
+Use x86-64 Linux with AVX2. Place a [Rattlecage checkout](https://github.com/offlineartisan/rattlecage/tree/3225c5de77a8f5fb70d40fee70f8457b60d583ff) named `rattlecage` beside this repository. Follow its [toolchain instructions](https://github.com/offlineartisan/rattlecage/blob/3225c5de77a8f5fb70d40fee70f8457b60d583ff/README.md#building-the-toolchain) first. From this repository's root on the proof branch, run the following commands with Bazel 9.3.1.
 
 ```sh
 cd rattle_opt
